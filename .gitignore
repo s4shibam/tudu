@@ -37,3 +37,6 @@ build/
 
 ### Local Files ###
 *.local.*
+
+### Docker Volumes ###
+.postgres
